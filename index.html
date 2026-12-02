@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-fT4tBju9jHpf+ZvCkuXfV6c8KZbw4UCpH7p4SgKmF4A='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' https://international-stork-d4bl088a3cbb.api.tcloudbasegateway.com; object-src 'none'; base-uri 'self'; form-action 'none'; frame-src 'none'; worker-src 'none'; manifest-src 'self'; media-src 'self'; upgrade-insecure-requests" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0B0612" />
+    <meta name="wuhu-public-key" content="%VITE_CB_PUBLISHABLE_KEY%" />
+    <script defer src="%BASE_URL%teacher-invite.js"></script>
+    <title>五虎杯 · 南开中学篮球赛</title>
+    <meta name="description" content="2026–2027 学年五虎杯篮球比赛（高中男子组 24 支队）：选择主队，查看赛程比分、晋级之路、小组积分与数据王。" />
+    <meta name="keywords" content="五虎杯,南开中学,篮球赛,赛程,比分" />
+    <!-- 分享卡片（微信、QQ、钉钉等）。上线绑定域名后，把 og:url 和 og:image 改成完整网址 -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="五虎杯 · 为荣誉而战" />
+    <meta property="og:description" content="24 支队伍 · 28 场比赛 · 一个冠军。选择你的主队，为它呐喊！" />
+    <meta property="og:image" content="/og.jpg" />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <!-- 脚本加载前就显示深色底和加载动画，避免白屏 -->
+    <style>
+      html,body{margin:0;background:#0b0612}
+      #boot{position:fixed;inset:0;display:grid;place-items:center;color:#cc8be3;font:600 12px/1 system-ui,sans-serif;letter-spacing:.5em}
+      #boot i{display:block;width:44px;height:44px;margin:0 auto 18px;border-radius:50%;border:2px solid rgba(204,139,227,.2);border-top-color:#f3ddae;animation:s 1s linear infinite}
+      @keyframes s{to{transform:rotate(360deg)}}
+      html[data-theme=light],html[data-theme=light] body{background:#f7f1ff}
+    </style>
+    <script>
+      try { if (localStorage.getItem('wuhu-cup.theme') === 'light') document.documentElement.dataset.theme = 'light' } catch (e) {}
+      // 12 秒还没加载出来（多半是系统太旧或网络问题），给出提示
+      setTimeout(function () {
+        var b = document.getElementById('boot')
+        if (b && b.parentNode) b.innerHTML = '<div style="max-width:300px;padding:0 24px;line-height:1.9;letter-spacing:.05em;font-weight:500;color:#e2b8f0;text-align:center">网页加载有点慢……<br><br>如果一直打不开：<br>① 刷新一下或换个网络<br>② 微信里点右上角「···」→「在浏览器打开」<br>③ iPhone 请升级到 iOS 15.4 或更新版本</div>'
+      }, 12000)
+    </script>
+  </head>
+  <body>
+    <div id="root"><div id="boot"><div><i></i>五虎杯</div></div></div>
+    <noscript><p style="color:#fff;text-align:center;padding:40px">请开启浏览器的 JavaScript 后访问五虎杯网站。</p></noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

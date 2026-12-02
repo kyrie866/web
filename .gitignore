@@ -1,0 +1,32 @@
+node_modules
+dist
+.DS_Store
+*.log
+.vite
+tsconfig.tsbuildinfo
+
+# 密钥与本地配置（绝不能提交）
+.env
+.env.local
+cloudbase-key.txt
+cloudbase-key.txt/
+
+# 构建产物与临时文件
+Claude outputs/
+上线包/
+_to_delete/
+*.zip
+
+# 证据材料（含 IP、留言等，不公开）
+证据材料/
+
+# 背景音乐：只提交原创的 wuhu-arena.mp3 和说明，商业歌曲不进仓库
+public/music/*
+!public/music/wuhu-arena.mp3
+!public/music/放歌说明.txt
+*.wav
+
+# 生产事故与账号操作记录含私有标识，保留在本地。
+/sql/manual-ops.sql
+/sql/fix-1123-g1-6.sql
+/sql/v32-merge-nanbin.sql

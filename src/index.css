@@ -1,0 +1,592 @@
+@import 'tailwindcss';
+
+/* ============ 设计令牌：南开紫 · 夜场 ============ */
+@theme {
+  /* 底色：接近黑色的深紫，模拟夜间球馆 */
+  --color-ink-950: #0b0612;
+  --color-ink-900: #110a1b;
+  --color-ink-850: #160d23;
+  --color-ink-800: #1c112c;
+  --color-ink-700: #281a3c;
+  --color-ink-600: #3a2856;
+
+  /* 南开紫（取自校徽）及其明暗梯度 */
+  --color-nk-200: #f1dcf7;
+  --color-nk-300: #e2b8f0;
+  --color-nk-400: #cc8be3;
+  --color-nk-500: #a855c8;
+  --color-nk-600: #8e36ae;
+  --color-nk-700: #7f2572;
+  --color-nk-800: #5b1a52;
+
+  /* 香槟金：只用于冠军 / 第一名 */
+  --color-gold-200: #f8ead0;
+  --color-gold-300: #f3ddae;
+  --color-gold-400: #e7c58a;
+  --color-gold-500: #cfa35f;
+
+  --font-sans: 'PingFang SC', 'HarmonyOS Sans SC', 'Microsoft YaHei UI', 'Microsoft YaHei',
+    'Noto Sans SC', system-ui, sans-serif;
+  /* 标题：思源黑体 Black；大数字 / 英文：Anton（赛事海报风） */
+  --font-display: 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  --font-anton: 'Anton', 'Impact', 'Arial Narrow', sans-serif;
+  --font-num: 'Barlow Condensed', 'DIN Alternate', 'Arial Narrow', sans-serif;
+
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 0;
+    -webkit-tap-highlight-color: transparent;
+  }
+  body {
+    @apply bg-ink-950 font-sans text-white antialiased;
+    font-feature-settings: 'tnum' 1;
+  }
+  ::selection {
+    @apply bg-nk-500/60 text-white;
+  }
+}
+
+@layer utilities {
+  .num {
+    font-family: var(--font-num);
+    font-variant-numeric: tabular-nums;
+    letter-spacing: 0.01em;
+  }
+  .anton {
+    font-family: var(--font-anton);
+    font-weight: 400;
+    letter-spacing: 0.01em;
+    font-variant-numeric: tabular-nums;
+  }
+  /* 网点（半调）纹理 */
+  .halftone {
+    background-image: radial-gradient(rgb(255 255 255 / 0.13) 1.2px, transparent 1.6px);
+    background-size: 9px 9px;
+  }
+  /* 描边空心字 */
+  .stroke-text {
+    color: transparent;
+    -webkit-text-stroke: 1.5px rgb(255 255 255 / 0.16);
+  }
+  /* 斜切按钮（平行四边形） */
+  .cut {
+    clip-path: polygon(8% 0, 100% 0, 92% 100%, 0 100%);
+  }
+  .text-gradient-nk {
+    background: linear-gradient(180deg, #ffffff 0%, #f1dcf7 45%, #cc8be3 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .text-gradient-gold {
+    background: linear-gradient(180deg, #fff6e4 0%, #e7c58a 60%, #b8873f 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  /* 玻璃质感卡片 */
+  .glass {
+    background: linear-gradient(180deg, rgb(255 255 255 / 0.06), rgb(255 255 255 / 0.02));
+    border: 1px solid rgb(255 255 255 / 0.08);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+  }
+  .hairline {
+    border-color: rgb(255 255 255 / 0.08);
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    scrollbar-width: none;
+  }
+}
+
+/* 颗粒噪点，给深色背景增加质感 */
+.grain::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 60;
+  opacity: 0.06;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* 比分条无限滚动 */
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+.marquee {
+  animation: marquee 40s linear infinite;
+}
+.marquee:hover {
+  animation-play-state: paused;
+}
+
+/* 卡片光泽扫过 */
+.sheen {
+  position: relative;
+  overflow: hidden;
+}
+.sheen::before {
+  content: '';
+  position: absolute;
+  inset: -50%;
+  background: linear-gradient(
+    105deg,
+    transparent 40%,
+    rgb(255 255 255 / 0.1) 50%,
+    transparent 60%
+  );
+  transform: translateX(-100%);
+  transition: transform 0.9s var(--ease-out-expo);
+  pointer-events: none;
+  z-index: 1;
+}
+.sheen:hover::before {
+  transform: translateX(100%);
+}
+
+@keyframes spin-slow {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.spin-slow {
+  animation: spin-slow 28s linear infinite;
+}
+@keyframes pulse-dot {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.35;
+  }
+}
+.pulse-dot {
+  animation: pulse-dot 1.6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee,
+  .spin-slow,
+  .pulse-dot {
+    animation: none;
+  }
+  .sheen::before {
+    display: none;
+  }
+}
+
+/* 旋转的渐变描边（用于主队卡、确认条） */
+@property --angle {
+  syntax: '<angle>';
+  initial-value: 0deg;
+  inherits: false;
+}
+@keyframes rotate-angle {
+  to {
+    --angle: 360deg;
+  }
+}
+.conic-border {
+  background: conic-gradient(
+    from var(--angle),
+    rgb(255 255 255 / 0.08) 0deg,
+    #cc8be3 60deg,
+    #f3ddae 110deg,
+    rgb(255 255 255 / 0.08) 170deg,
+    rgb(255 255 255 / 0.08) 360deg
+  );
+  animation: rotate-angle 5s linear infinite;
+}
+
+/* 背景极光缓慢漂移 */
+@keyframes aurora {
+  0%,
+  100% {
+    transform: translate(-50%, 0) scale(1);
+  }
+  50% {
+    transform: translate(-46%, 6%) scale(1.12);
+  }
+}
+.aurora {
+  animation: aurora 14s ease-in-out infinite;
+}
+
+/* 滚动进度条 */
+.progress-bar {
+  background: linear-gradient(90deg, #7f2572, #cc8be3, #f3ddae);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .conic-border,
+  .aurora {
+    animation: none;
+  }
+}
+
+/* 警戒线（火药味擂台） */
+.caution-tape {
+  background: repeating-linear-gradient(-45deg, #f5b301 0 14px, #1a1a1a 14px 28px);
+}
+.caution-tape > div {
+  background: #f5b301;
+  padding: 0 0.75rem;
+  color: #1a1a1a;
+}
+
+/* =====================================================================
+ *  主题切换
+ *  - 默认：夜场（深紫）
+ *  - [data-theme='light']：青春活力（浅紫 + 霓虹粉橙），通过重映射同一组颜色变量实现
+ *  - .scope-dark：在亮色主题里强制保留深色的区块（海报卡片等）
+ *  - .on-accent：彩色底上的文字始终是白色
+ * ===================================================================== */
+[data-theme='light'] {
+  color-scheme: light;
+  --tl: 0.62;
+  --color-ink-950: #f7f1ff;
+  --color-ink-900: #ffffff;
+  --color-ink-850: #fbf7ff;
+  --color-ink-800: #f1e6fd;
+  --color-ink-700: #e5d3fa;
+  --color-ink-600: #d2b6f3;
+  --color-white: #2a0f47;
+
+  --color-nk-200: #6a1fb0;
+  --color-nk-300: #7b2fd0;
+  --color-nk-400: #9446eb;
+  --color-nk-500: #9b4dff;
+  --color-nk-600: #8a3cf5;
+  --color-nk-700: #6f22d6;
+  --color-nk-800: #5317a8;
+
+  --color-gold-200: #e0306f;
+  --color-gold-300: #ff4f8b;
+  --color-gold-400: #ff7a59;
+  --color-gold-500: #ff9b3d;
+}
+[data-theme='light'] body {
+  background:
+    radial-gradient(1200px 600px at 100% 0%, rgb(255 122 200 / 0.12), transparent 60%),
+    radial-gradient(900px 700px at 0% 30%, rgb(155 77 255 / 0.1), transparent 60%),
+    var(--color-ink-950);
+  background-attachment: fixed;
+}
+[data-theme='light'] .grain::after {
+  opacity: 0.025;
+}
+[data-theme='light'] .halftone {
+  background-image: radial-gradient(rgb(123 47 208 / 0.14) 1.2px, transparent 1.6px);
+}
+[data-theme='light'] .stroke-text {
+  -webkit-text-stroke-color: rgb(123 47 208 / 0.16);
+}
+[data-theme='light'] .text-gradient-nk {
+  background-image: linear-gradient(180deg, #2a0f47 0%, #7b2fd0 55%, #c04dff 100%);
+}
+[data-theme='light'] .text-gradient-gold {
+  background-image: linear-gradient(180deg, #ff9b3d 0%, #ff4f8b 60%, #c2185b 100%);
+}
+[data-theme='light'] .glass {
+  background: linear-gradient(180deg, rgb(255 255 255 / 0.85), rgb(255 255 255 / 0.6));
+  border-color: rgb(123 47 208 / 0.12);
+}
+[data-theme='light'] .hairline {
+  border-color: rgb(123 47 208 / 0.12);
+}
+[data-theme='light'] .conic-border {
+  background: conic-gradient(from var(--angle), rgb(123 47 208 / 0.1) 0deg, #9b4dff 60deg, #ff4f8b 110deg, rgb(123 47 208 / 0.1) 170deg, rgb(123 47 208 / 0.1) 360deg);
+}
+[data-theme='light'] .progress-bar {
+  background: linear-gradient(90deg, #6f22d6, #ff4f8b, #ff9b3d);
+}
+/* 亮色主题下的卡片投影（让白卡片从浅紫底上浮起来） */
+[data-theme='light'] .bg-ink-900,
+[data-theme='light'] .bg-ink-850 {
+  box-shadow: 0 1px 0 rgb(255 255 255 / 0.8) inset, 0 12px 32px -18px rgb(90 30 160 / 0.28);
+}
+[data-theme='light'] .hero-sky {
+  background:
+    radial-gradient(ellipse at 75% 30%, #ffd1ec 0%, transparent 45%),
+    radial-gradient(ellipse at 20% 80%, #d9c2ff 0%, transparent 50%),
+    linear-gradient(160deg, #f6eeff 0%, #efe0ff 45%, #ffe6f2 100%) !important;
+}
+
+.scope-dark,
+[data-theme='light'] .scope-dark {
+  --tl: 1;
+  --color-ink-950: #0b0612;
+  --color-ink-900: #110a1b;
+  --color-ink-850: #160d23;
+  --color-ink-800: #1c112c;
+  --color-ink-700: #281a3c;
+  --color-ink-600: #3a2856;
+  --color-white: #fff;
+  --color-nk-200: #f1dcf7;
+  --color-nk-300: #e2b8f0;
+  --color-nk-400: #cc8be3;
+  --color-nk-500: #a855c8;
+  --color-nk-600: #8e36ae;
+  --color-nk-700: #7f2572;
+  --color-nk-800: #5b1a52;
+  --color-gold-200: #f8ead0;
+  --color-gold-300: #f3ddae;
+  --color-gold-400: #e7c58a;
+  --color-gold-500: #cfa35f;
+  color: var(--color-white);
+}
+.on-accent,
+.on-accent * {
+  --color-white: #fff;
+  --color-ink-950: #1f0a33;
+}
+
+/* 主题切换时的圆形扩散 */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+
+/* ================= 2K 风格徽章 ================= */
+/* 名人堂 / 传奇：斜向高光扫过 */
+@keyframes badge-sheen {
+  0%,
+  55% {
+    transform: translateX(-120%);
+  }
+  100% {
+    transform: translateX(120%);
+  }
+}
+.badge-sheen {
+  background: linear-gradient(105deg, transparent 35%, rgb(255 255 255 / 0.55) 50%, transparent 65%);
+  animation: badge-sheen 2.8s ease-in-out infinite;
+  mix-blend-mode: overlay;
+}
+/* 传奇：旋转的彩虹描边 */
+.badge-legend-ring {
+  background: conic-gradient(from var(--angle), #ff5fa2, #ffcf5c, #5cffb7, #5cc8ff, #b45cff, #ff5fa2);
+  animation: rotate-angle 3s linear infinite;
+}
+/* 传奇：图标色相流转 */
+@keyframes badge-hue {
+  to {
+    filter: hue-rotate(360deg);
+  }
+}
+.badge-legend-spin {
+  animation: badge-hue 4s linear infinite;
+}
+.badge-legend-text {
+  background: linear-gradient(90deg, #ff5fa2, #ffcf5c, #5cffb7, #5cc8ff, #b45cff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+@media (prefers-reduced-motion: reduce) {
+  .badge-sheen,
+  .badge-legend-ring,
+  .badge-legend-spin {
+    animation: none;
+  }
+}
+
+/* 亮色主题里的深色区块：恢复夜场版的渐变字、网点和描边 */
+[data-theme='light'] .scope-dark .text-gradient-gold {
+  background-image: linear-gradient(180deg, #fff6e4 0%, #e7c58a 60%, #b8873f 100%);
+}
+[data-theme='light'] .scope-dark .text-gradient-nk {
+  background-image: linear-gradient(180deg, #ffffff 0%, #f1dcf7 45%, #cc8be3 100%);
+}
+[data-theme='light'] .scope-dark .halftone {
+  background-image: radial-gradient(rgb(255 255 255 / 0.13) 1.2px, transparent 1.6px);
+}
+[data-theme='light'] .scope-dark .conic-border {
+  background: conic-gradient(from var(--angle), rgb(255 255 255 / 0.08) 0deg, #cc8be3 60deg, #f3ddae 110deg, rgb(255 255 255 / 0.08) 170deg, rgb(255 255 255 / 0.08) 360deg);
+}
+
+/* ================= 冠军殿堂 ================= */
+/* 金属金字 */
+.gold-metal {
+  background: linear-gradient(180deg, #fff8e6 0%, #f3ddae 30%, #c99a4e 55%, #fff1c9 70%, #a8792f 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 2px 0 rgb(80 50 10 / 0.6)) drop-shadow(0 0 18px rgb(231 197 138 / 0.25));
+}
+/* 冠军旗：南开紫绒布 + 金边 + 燕尾 */
+.banner-cloth {
+  background:
+    linear-gradient(90deg, transparent 0 12px, rgb(231 197 138 / 0.9) 12px 14px, transparent 14px calc(100% - 14px), rgb(231 197 138 / 0.9) calc(100% - 14px) calc(100% - 12px), transparent calc(100% - 12px)),
+    repeating-linear-gradient(90deg, rgb(255 255 255 / 0.025) 0 2px, transparent 2px 6px),
+    linear-gradient(180deg, #6b1f7e 0%, #4b1258 60%, #2e0a38 100%);
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% calc(100% - 46px), 0 100%);
+  box-shadow: inset 0 0 0 4px rgb(231 197 138 / 0.85), inset 0 0 40px rgb(0 0 0 / 0.45);
+  filter: drop-shadow(0 30px 40px rgb(0 0 0 / 0.55));
+}
+/* 冠军档案：流动金边 */
+.gold-plate {
+  background: conic-gradient(from var(--angle), #6b4a1c, #f3ddae, #b8873f, #fff6dc, #6b4a1c);
+  animation: rotate-angle 6s linear infinite;
+  box-shadow: 0 30px 60px -30px rgb(231 197 138 / 0.45);
+}
+/* 球衣号小牌 */
+.jersey-chip {
+  color: #2a1a06;
+  background: linear-gradient(160deg, #fff4d6, #e7c58a 55%, #b8873f);
+  clip-path: polygon(22% 0, 78% 0, 100% 18%, 100% 100%, 0 100%, 0 18%);
+  box-shadow: inset 0 -3px 0 rgb(0 0 0 / 0.15);
+}
+/* 聚光灯光柱 */
+@keyframes spot-sway {
+  0%,
+  100% {
+    transform: rotate(var(--r, 0deg));
+    opacity: 0.55;
+  }
+  50% {
+    transform: rotate(calc(var(--r, 0deg) * -0.4));
+    opacity: 0.85;
+  }
+}
+.spotlight {
+  background: linear-gradient(180deg, rgb(255 240 210 / 0.22), rgb(255 230 180 / 0.05) 60%, transparent);
+  clip-path: polygon(42% 0, 58% 0, 100% 100%, 0 100%);
+  filter: blur(6px);
+  animation: spot-sway 9s ease-in-out infinite;
+}
+/* 彩带飘落 */
+@keyframes confetti-fall {
+  0% {
+    transform: translate3d(0, -20px, 0) rotate(0deg) rotateY(0deg);
+    opacity: 0;
+  }
+  10% {
+    opacity: 1;
+  }
+  100% {
+    transform: translate3d(40px, 820px, 0) rotate(540deg) rotateY(720deg);
+    opacity: 0;
+  }
+}
+.confetti {
+  animation: confetti-fall 12s linear infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .gold-plate,
+  .spotlight,
+  .confetti {
+    animation: none;
+  }
+  .confetti {
+    display: none;
+  }
+}
+
+/* 追评：刚发出的回复闪一下 */
+@keyframes reply-flash {
+  0%, 30% { background: color-mix(in srgb, var(--color-nk-500) 22%, transparent); }
+  100% { background: transparent; }
+}
+.reply-flash { animation: reply-flash 2.2s ease-out; border-radius: 4px; }
+@media (prefers-reduced-motion: reduce) { .reply-flash { animation: none; } }
+
+/* ================= 全站动效（src/fx.ts） ================= */
+@property --fx-a { syntax: '<number>'; inherits: false; initial-value: 0; }
+@property --mx { syntax: '<length>'; inherits: false; initial-value: -999px; }
+@property --my { syntax: '<length>'; inherits: false; initial-value: -999px; }
+@property --tx { syntax: '<length>'; inherits: false; initial-value: 0px; }
+@property --ty { syntax: '<length>'; inherits: false; initial-value: 0px; }
+
+@layer base {
+  @media (prefers-reduced-motion: no-preference) {
+    /* 按下回弹：所有按钮 / 链接按下缩一点，松手带一点过冲弹回来（放在 base 层，组件自己的 transition 优先） */
+    :where(button:not(:disabled), a, [role='button']) {
+      transition: scale 0.45s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+    :where(button:not(:disabled), a, [role='button']):active {
+      scale: 0.95;
+      transition-duration: 0.12s;
+    }
+  }
+}
+
+@layer components {
+  @media (prefers-reduced-motion: no-preference) {
+    /* 跟手柔光 */
+    .fx-card {
+      background-image: radial-gradient(260px circle at var(--mx) var(--my), rgb(204 139 227 / calc(var(--fx-a) * 0.14)), transparent 70%);
+      transition: --fx-a 0.45s ease, --mx 0.12s ease-out, --my 0.12s ease-out, scale 0.45s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+    [data-theme='light'] .fx-card {
+      background-image: radial-gradient(260px circle at var(--mx) var(--my), rgb(168 85 200 / calc(var(--fx-a) * 0.12)), transparent 70%);
+    }
+    /* 磁吸按钮 */
+    .fx-magnet {
+      translate: var(--tx) var(--ty);
+      transition: translate 0.55s cubic-bezier(0.2, 1.4, 0.4, 1), scale 0.45s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.2s;
+    }
+  }
+}
+
+/* 球员卡：放射光慢转 + 全息流光（形状和卡框一致） */
+@keyframes mtc-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes mtc-sheen {
+  0% {
+    background-position: 160% 0;
+  }
+  100% {
+    background-position: -60% 0;
+  }
+}
+.mtc-rays {
+  animation: mtc-spin 60s linear infinite;
+}
+.mtc-holo {
+  clip-path: polygon(6.8% 0, 93.2% 0, 100% 4.86%, 100% 89.7%, 90.4% 100%, 9.6% 100%, 0 89.7%, 0 4.86%);
+  background: linear-gradient(115deg, transparent 35%, rgb(255 255 255 / 0.28) 46%, rgb(255 190 240 / 0.22) 50%, rgb(150 220 255 / 0.18) 54%, transparent 64%);
+  background-size: 250% 100%;
+  mix-blend-mode: overlay;
+  animation: mtc-sheen 4.5s ease-in-out infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .mtc-rays,
+  .mtc-holo {
+    animation: none;
+  }
+}
+.sc-holo {
+  background: linear-gradient(115deg, transparent 35%, rgb(255 255 255 / 0.32) 46%, rgb(255 190 240 / 0.24) 50%, rgb(150 220 255 / 0.2) 54%, transparent 64%);
+  background-size: 250% 100%;
+  mix-blend-mode: overlay;
+  animation: mtc-sheen 5s ease-in-out infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .sc-holo {
+    animation: none;
+  }
+}
+
+.animated-card .sc-holo {
+  background-image: linear-gradient(114deg, transparent 36%, rgb(255 179 78 / 0.56) 46%, rgb(255 253 201 / 0.55) 50%, rgb(48 230 255 / 0.46) 55%, transparent 66%);
+  animation-duration: 2.8s;
+}

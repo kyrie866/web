@@ -1,0 +1,48 @@
+# 早期的 GitHub Pages 部署。正式环境在腾讯云 CloudBase（见 docs/运维手册.md），
+# 所以这里改成只能在 Actions 页面手动触发，推送代码不会自动部署。
+name: Deploy to GitHub Pages (manual)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      # 项目站点的地址是 https://<用户名>.github.io/<仓库名>/
+      # 绑定自定义域名后，把下面这行改成 BASE_PATH: /
+      - run: npm run build
+        env:
+          BASE_PATH: /${{ github.event.repository.name }}/
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

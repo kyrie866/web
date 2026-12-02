@@ -1,0 +1,18 @@
+五虎杯网站 · 背景音乐
+
+已经自带一首原创的「五虎杯主场」（wuhu-arena.mp3）：观众声浪 + 体育馆大鼓 + 「Let's go」拍手 + 球馆风琴冲锋号，
+全部是程序合成的，没有版权问题，可以放心公开播放。
+
+想加下面这些歌，把 mp3 放进这个文件夹（文件名必须一模一样），然后让 Claude 重新打包上传：
+  power.mp3                 Kanye West - POWER
+  jesus-walks.mp3           Kanye West - Jesus Walks
+  in-paris.mp3              JAY-Z & Kanye West - N****s in Paris
+  laugh-now-cry-later.mp3   Drake ft. Lil Durk - Laugh Now Cry Later
+  sicko-mode.mp3            Travis Scott - SICKO MODE
+  pushin-p.mp3              Gunna & Future ft. Young Thug - pushin P
+没放的歌不会显示。
+
+注意：
+1. 这些是商业歌曲，公开网站播放需要版权方授权；请确认你有权使用这些音频。Claude 不会替你从网上下载它们。
+2. 建议用 clean（干净版）——原版歌词有脏话和种族词，学校网站不合适。
+3. 建议转成 128kbps 以内的 mp3（每首 3–4 MB），省流量和云开发资源点。

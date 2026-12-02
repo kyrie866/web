@@ -1,0 +1,1242 @@
+[
+ {
+  "id": "p-14",
+  "kind": "player",
+  "name": "杨轩雨",
+  "team": "g2-9",
+  "number": 23,
+  "ovr": 100,
+  "rarity": "legend",
+  "art": {
+   "h": 962,
+   "w": 720,
+   "src": "players/cards/yang-xuanyu.webp",
+   "logo": [
+    622,
+    822,
+    52
+   ],
+   "plate": [
+    350,
+    822
+   ]
+  },
+  "owners": 0
+ },
+ {
+  "id": "p-16",
+  "kind": "player",
+  "name": "汪奇",
+  "team": "g2-11",
+  "number": null,
+  "ovr": 96,
+  "rarity": "legend",
+  "art": {
+   "src": "players/cards/wang-qi-void.webp",
+   "w": 720,
+   "h": 926,
+   "logo": [
+    610,
+    805,
+    50
+   ],
+   "plate": [
+    344,
+    799
+   ]
+  },
+  "owners": 0
+ },
+ {
+  "id": "p-24",
+  "kind": "player",
+  "name": "付鸿茁",
+  "team": "g2-4",
+  "number": 67,
+  "ovr": 96,
+  "rarity": "legend",
+  "art": {
+   "h": 960,
+   "w": 720,
+   "src": "players/cards/fu-hongzhuo-warp-zone.webp",
+   "logo": [
+    593,
+    682,
+    49
+   ],
+   "plate": [
+    374,
+    744,
+    0.85
+   ],
+   "plateCover": [
+    260,
+    710,
+    235,
+    86
+   ]
+  },
+  "owners": 0
+ },
+ {
+  "id": "p-79",
+  "kind": "player",
+  "name": "韩华懿",
+  "team": "g1-12",
+  "number": null,
+  "ovr": 96,
+  "rarity": "legend",
+  "art": {
+   "src": "players/cards/han-huayi-pink.webp",
+   "w": 720,
+   "h": 971,
+   "plate": [
+    352,
+    861,
+    0.82
+   ]
+  },
+  "owners": 0
+ },
+ {
+  "id": "p-13",
+  "kind": "player",
+  "name": "王喻涵",
+  "team": "g2-1",
+  "number": null,
+  "ovr": 100,
+  "rarity": "legend",
+  "art": {
+   "h": 927,
+   "w": 720,
+   "src": "players/cards/wang-yuhan.webp",
+   "plate": [
+    360,
+    830,
+    0.62
+   ],
+   "ovrLabel": [
+    "GOAT",
+    545,
+    112
+   ]
+  },
+  "owners": 0
+ },
+ {
+  "id": "x-li-maojia",
+  "kind": "player",
+  "name": "李茂嘉",
+  "team": "g2-11",
+  "number": null,
+  "ovr": 96,
+  "rarity": "legend",
+  "art": {
+   "h": 978,
+   "w": 720,
+   "src": "players/cards/li-maojia.webp",
+   "logo": [
+    604,
+    737,
+    42
+   ],
+   "plate": [
+    370,
+    815,
+    0.95
+   ]
+  },
+  "owners": 0
+ },
+ {
+  "id": "p-3",
+  "kind": "player",
+  "name": "康睿",
+  "team": "g2-5",
+  "number": null,
+  "ovr": 95,
+  "rarity": "legend",
+  "art": {
+   "h": 924,
+   "w": 720,
+   "src": "players/cards/kang-rui.webp",
+   "logo": [
+    617,
+    805,
+    52
+   ],
+   "plate": [
+    350,
+    805
+   ]
+  },
+  "owners": 0
+ },
+ {
+  "id": "p-4",
+  "kind": "player",
+  "name": "娄家皓",
+  "team": "g2-9",
+  "number": null,
+  "ovr": 95,
+  "rarity": "legend",
+  "art": {
+   "h": 1055,
+   "w": 720,
+   "src": "players/cards/lou-jiahao.webp",
+   "logo": [
+    640,
+    940,
+    52
+   ],
+   "plate": [
+    345,
+    940
+   ]
+  },
+  "owners": 0
+ },
+ {
+  "id": "p-21",
+  "kind": "player",
+  "name": "谢峻箫",
+  "team": "g2-11",
+  "number": null,
+  "ovr": 91,
+  "rarity": "epic",
+  "art": {
+   "src": "players/cards/xie-junxiao-prime.webp",
+   "w": 720,
+   "h": 949,
+   "plate": [
+    343,
+    819,
+    0.84
+   ]
+  },
+  "owners": 0
+ },
+ {
+  "id": "p-18",
+  "kind": "player",
+  "name": "曹凌岳",
+  "team": "g2-4",
+  "number": 28,
+  "ovr": 88,
+  "rarity": "epic",
+  "art": {
+   "h": 1008,
+   "w": 720,
+   "src": "players/cards/cao-lingyue.webp"
+  },
+  "owners": 0
+ },
+ {
+  "id": "x-yan-yuchen",
+  "kind": "player",
+  "name": "闫予辰",
+  "team": "g2-11",
+  "number": null,
+  "ovr": 87,
+  "rarity": "epic",
+  "art": {
+   "h": 1008,
+   "w": 720,
+   "src": "players/cards/yan-yuchen-jumpshot.webp"
+  },
+  "owners": 0
+ },
+ {
+  "id": "x-ren-xiaoyu",
+  "kind": "player",
+  "name": "任萧宇",
+  "team": "g2-4",
+  "number": 23,
+  "ovr": 86,
+  "rarity": "epic",
+  "art": {
+   "h": 1008,
+   "w": 720,
+   "src": "players/cards/ren-xiaoyu.webp"
+  },
+  "owners": 0
+ },
+ {
+  "id": "x-liu-zhijie",
+  "kind": "player",
+  "name": "刘智杰",
+  "team": "g2-2",
+  "number": 20,
+  "ovr": 85,
+  "rarity": "epic",
+  "art": {
+   "h": 1008,
+   "w": 720,
+   "src": "players/cards/liu-zhijie.webp"
+  },
+  "owners": 0
+ },
+ {
+  "id": "p-19",
+  "kind": "player",
+  "name": "吴润洲",
+  "team": "g2-4",
+  "number": 30,
+  "ovr": 87,
+  "rarity": "epic",
+  "art": {
+   "h": 1008,
+   "w": 720,
+   "src": "players/cards/wu-runzhou-87-epic.webp"
+  },
+  "owners": 0
+ },
+ {
+  "id": "x-dai-zhihan",
+  "kind": "player",
+  "name": "代知翰",
+  "team": "g2-2",
+  "number": 5,
+  "ovr": 91,
+  "rarity": "epic",
+  "art": {
+   "h": 1008,
+   "w": 720,
+   "src": "players/cards/dai-zhihan-91-epic.webp"
+  },
+  "owners": 0
+ },
+ {
+  "id": "p-25",
+  "kind": "player",
+  "name": "王潇",
+  "team": "g2-11",
+  "number": null,
+  "ovr": 83,
+  "rarity": "rare",
+  "art": {
+   "h": 1008,
+   "w": 720,
+   "src": "players/cards/wang-xiao.webp"
+  },
+  "owners": 0
+ },
+ {
+  "id": "p-26",
+  "kind": "player",
+  "name": "赵灿辰",
+  "team": "g2-2",
+  "number": 1,
+  "ovr": 83,
+  "rarity": "rare",
+  "art": {
+   "h": 1008,
+   "w": 720,
+   "src": "players/cards/zhao-canchen.webp"
+  },
+  "owners": 0
+ },
+ {
+  "id": "x-he-xingyan",
+  "kind": "player",
+  "name": "何邢言",
+  "team": "g2-2",
+  "number": 8,
+  "ovr": 92,
+  "rarity": "rare",
+  "art": {
+   "h": 1008,
+   "w": 720,
+   "src": "players/cards/he-xingyan-92.webp"
+  },
+  "owners": 0
+ },
+ {
+  "id": "x-shen-hanyu",
+  "kind": "player",
+  "name": "申瀚宇",
+  "team": "g2-11",
+  "number": null,
+  "ovr": 82,
+  "rarity": "rare",
+  "art": {
+   "h": 1008,
+   "w": 720,
+   "src": "players/cards/shen-hanyu.webp"
+  },
+  "owners": 0
+ },
+ {
+  "id": "x-gao-jinglin",
+  "kind": "player",
+  "name": "高靖淋",
+  "team": "g2-4",
+  "number": 11,
+  "ovr": 81,
+  "rarity": "rare",
+  "art": {
+   "h": 1008,
+   "w": 720,
+   "src": "players/cards/gao-jinglin.webp"
+  },
+  "owners": 0
+ },
+ {
+  "id": "x-li-jiongsu",
+  "kind": "player",
+  "name": "李炯溯",
+  "team": "g2-2",
+  "number": 17,
+  "ovr": 81,
+  "rarity": "rare",
+  "art": {
+   "h": 1008,
+   "w": 720,
+   "src": "players/cards/li-jiongsu.webp"
+  },
+  "owners": 0
+ },
+ {
+  "id": "x-teng-yichen",
+  "kind": "player",
+  "name": "滕奕辰",
+  "team": "g2-2",
+  "number": 11,
+  "ovr": 80,
+  "rarity": "rare",
+  "art": {
+   "h": 1008,
+   "w": 720,
+   "src": "players/cards/teng-yichen.webp"
+  },
+  "owners": 0
+ },
+ {
+  "id": "x-wang-junhan",
+  "kind": "player",
+  "name": "王俊涵",
+  "team": "g2-11",
+  "number": null,
+  "ovr": 80,
+  "rarity": "rare",
+  "art": {
+   "h": 1008,
+   "w": 720,
+   "src": "players/cards/wang-junhan.webp"
+  },
+  "owners": 0
+ },
+ {
+  "id": "x-wang-zhongrui",
+  "kind": "player",
+  "name": "王钟瑞",
+  "team": "g2-2",
+  "number": 23,
+  "ovr": 79,
+  "rarity": "rare",
+  "art": {
+   "h": 1008,
+   "w": 720,
+   "src": "players/cards/wang-zhongrui.webp"
+  },
+  "owners": 0
+ },
+ {
+  "id": "x-yao-shuyuan",
+  "kind": "player",
+  "name": "姚书源",
+  "team": "g2-11",
+  "number": null,
+  "ovr": 79,
+  "rarity": "rare",
+  "art": {
+   "h": 1008,
+   "w": 720,
+   "src": "players/cards/yao-shuyuan.webp"
+  },
+  "owners": 0
+ },
+ {
+  "id": "x-du-yuwei",
+  "kind": "player",
+  "name": "杜玉炜",
+  "team": "g2-2",
+  "number": 13,
+  "ovr": 78,
+  "rarity": "rare",
+  "art": {
+   "h": 1008,
+   "w": 720,
+   "src": "players/cards/du-yuwei.webp"
+  },
+  "owners": 0
+ },
+ {
+  "id": "x-zhang-mingjun",
+  "kind": "player",
+  "name": "张洺郡",
+  "team": "g2-7",
+  "number": 14,
+  "ovr": 82,
+  "rarity": "rare",
+  "art": {
+   "src": "players/cards/zhang-mingjun-corrected.webp",
+   "w": 720,
+   "h": 1008
+  },
+  "owners": 0
+ },
+ {
+  "id": "x-zhang-junwei",
+  "kind": "player",
+  "name": "张峻玮",
+  "team": "g2-7",
+  "number": 7,
+  "ovr": 83,
+  "rarity": "rare",
+  "art": {
+   "w": 720,
+   "h": 1008,
+   "src": "players/cards/zhang-junwei-scene.webp"
+  },
+  "owners": 0
+ },
+ {
+  "id": "x-liang-shaohua",
+  "kind": "player",
+  "name": "梁少华",
+  "team": "g2-7",
+  "number": 13,
+  "ovr": 94,
+  "rarity": "legend",
+  "art": {
+   "src": "players/cards/liang-shaohua-season-94.webp",
+   "w": 720,
+   "h": 900,
+   "plate": [
+    360,
+    795,
+    0.92
+   ]
+  },
+  "owners": 0
+ },
+ {
+  "id": "x-huang-chengrui",
+  "kind": "player",
+  "name": "黄成睿",
+  "team": "g2-7",
+  "number": 3,
+  "ovr": 81,
+  "rarity": "rare",
+  "art": {
+   "w": 720,
+   "h": 1008,
+   "src": "players/cards/huang-chengrui-scene.webp"
+  },
+  "owners": 0
+ },
+ {
+  "id": "x-guo-wuxuan",
+  "kind": "player",
+  "name": "郭武轩",
+  "team": "g2-7",
+  "number": 30,
+  "ovr": 84,
+  "rarity": "rare",
+  "art": {
+   "w": 720,
+   "h": 1008,
+   "src": "players/cards/guo-wuxuan-scene.webp"
+  },
+  "owners": 0
+ },
+ {
+  "id": "x-xu-ruiling",
+  "kind": "player",
+  "name": "徐瑞玲",
+  "team": "g2-7",
+  "number": 88,
+  "ovr": 82,
+  "rarity": "rare",
+  "art": {
+   "w": 720,
+   "h": 1008,
+   "src": "players/cards/xu-ruiling-scene.webp"
+  },
+  "owners": 0
+ },
+ {
+  "id": "x-li-shijia",
+  "kind": "player",
+  "name": "李世嘉",
+  "team": "g2-7",
+  "number": 11,
+  "ovr": 83,
+  "rarity": "rare",
+  "art": {
+   "w": 720,
+   "h": 1008,
+   "src": "players/cards/li-shijia-scene.webp"
+  },
+  "owners": 0
+ },
+ {
+  "id": "x-fan-yichen",
+  "kind": "player",
+  "name": "樊一宸",
+  "team": "g2-8",
+  "number": 67,
+  "ovr": 94,
+  "rarity": "legend",
+  "art": {
+   "src": "players/cards/fan-yichen-glow.webp",
+   "w": 720,
+   "h": 1001
+  },
+  "owners": 0
+ },
+ {
+  "id": "x-lu-xinyan",
+  "kind": "player",
+  "name": "卢昕言",
+  "team": "g2-10",
+  "number": null,
+  "ovr": 82,
+  "rarity": "rare",
+  "art": {
+   "w": 720,
+   "h": 1008,
+   "src": "players/cards/lu-xinyan-scene.webp"
+  },
+  "owners": 0
+ },
+ {
+  "id": "x-guo-fengyuan",
+  "kind": "player",
+  "name": "郭丰源",
+  "team": "g2-10",
+  "number": 41,
+  "ovr": 84,
+  "rarity": "rare",
+  "art": {
+   "w": 720,
+   "h": 1008,
+   "src": "players/cards/guo-fengyuan-scene.webp"
+  },
+  "owners": 0
+ },
+ {
+  "id": "x-chen-yue",
+  "kind": "player",
+  "name": "陈岳",
+  "team": "g2-10",
+  "number": 48,
+  "ovr": 85,
+  "rarity": "rare",
+  "art": {
+   "w": 720,
+   "h": 1008,
+   "src": "players/cards/chen-yue-scene-85.webp"
+  },
+  "owners": 0
+ },
+ {
+  "id": "x-tian-yayun",
+  "kind": "player",
+  "name": "田亚运",
+  "team": "g2-10",
+  "number": null,
+  "ovr": 91,
+  "rarity": "epic",
+  "art": {
+   "w": 720,
+   "h": 1008,
+   "src": "players/cards/tian-yayun-scene.webp"
+  },
+  "owners": 0
+ },
+ {
+  "id": "x-hao-chenshuo",
+  "kind": "player",
+  "name": "郝晨朔",
+  "team": "g2-10",
+  "number": null,
+  "ovr": 82,
+  "rarity": "rare",
+  "art": {
+   "w": 720,
+   "h": 1008,
+   "src": "players/cards/hao-chenshuo-scene.webp"
+  },
+  "owners": 0
+ },
+ {
+  "id": "x-lai-yuming",
+  "kind": "player",
+  "name": "赖禹铭",
+  "team": "g2-10",
+  "number": 35,
+  "ovr": 86,
+  "rarity": "epic",
+  "art": {
+   "w": 720,
+   "h": 1008,
+   "src": "players/cards/lai-yuming-stadium.webp"
+  },
+  "owners": 0
+ },
+ {
+  "id": "x-shao-yibo",
+  "kind": "player",
+  "name": "邵艺博",
+  "team": "g2-10",
+  "number": null,
+  "ovr": 83,
+  "rarity": "rare",
+  "art": {
+   "w": 720,
+   "h": 1008,
+   "src": "players/cards/shao-yibo-scene.webp"
+  },
+  "owners": 0
+ },
+ {
+  "id": "x-yin-zhaorui",
+  "kind": "player",
+  "name": "尹兆睿",
+  "team": "g2-10",
+  "number": null,
+  "ovr": 84,
+  "rarity": "rare",
+  "art": {
+   "w": 720,
+   "h": 1008,
+   "src": "players/cards/yin-zhaorui-scene.webp"
+  },
+  "owners": 0
+ },
+ {
+  "id": "x-zhao-jiaye",
+  "kind": "player",
+  "name": "赵枷烨",
+  "team": "g2-10",
+  "number": 38,
+  "ovr": 85,
+  "rarity": "epic",
+  "art": {
+   "w": 720,
+   "h": 1008,
+   "src": "players/cards/zhao-jiaye-scene.webp"
+  },
+  "owners": 0
+ },
+ {
+  "id": "x-guo-hongyou",
+  "kind": "player",
+  "name": "郭泓佑",
+  "team": "g2-10",
+  "number": null,
+  "ovr": 90,
+  "rarity": "epic",
+  "art": {
+   "src": "players/cards/guo-hongyou-corrected-90.webp",
+   "w": 720,
+   "h": 1008
+  },
+  "owners": 0
+ },
+ {
+  "id": "x-yu-zihan",
+  "kind": "player",
+  "name": "于子涵",
+  "team": "g2-3",
+  "number": null,
+  "ovr": 83,
+  "rarity": "rare",
+  "art": {
+   "w": 720,
+   "h": 1008,
+   "src": "players/cards/yu-zihan-scene-g2-3.webp"
+  },
+  "owners": 0
+ },
+ {
+  "id": "x-xing-yifei",
+  "kind": "player",
+  "name": "王锦森",
+  "team": "g2-3",
+  "number": 24,
+  "ovr": 84,
+  "rarity": "rare",
+  "art": {
+   "src": "players/cards/wang-jinsen-corrected.webp",
+   "w": 720,
+   "h": 1008
+  },
+  "owners": 0
+ },
+ {
+  "id": "x-lv-zhengxuan",
+  "kind": "player",
+  "name": "吕政轩",
+  "team": "g1-12",
+  "number": null,
+  "ovr": 88,
+  "rarity": "epic",
+  "art": {
+   "w": 720,
+   "h": 1008,
+   "src": "players/cards/lv-zhengxuan.webp"
+  },
+  "owners": 0
+ },
+ {
+  "id": "x-guan-haoze",
+  "kind": "player",
+  "name": "关昊泽",
+  "team": "g1-12",
+  "number": null,
+  "ovr": 88,
+  "rarity": "epic",
+  "art": {
+   "w": 720,
+   "h": 1008,
+   "src": "players/cards/guan-haoze.webp"
+  },
+  "owners": 0
+ },
+ {
+  "id": "x-li-junxi",
+  "kind": "player",
+  "name": "李峻熙",
+  "team": "g2-8",
+  "number": null,
+  "ovr": 91,
+  "rarity": "epic",
+  "art": {
+   "src": "players/cards/li-junxi-glow.webp",
+   "w": 720,
+   "h": 1006,
+   "plate": [
+    364,
+    878,
+    0.9
+   ]
+  },
+  "owners": 0
+ },
+ {
+  "id": "x-wang-zican",
+  "kind": "player",
+  "name": "王子璨",
+  "team": "g2-6",
+  "number": null,
+  "ovr": 91,
+  "rarity": "epic",
+  "art": {
+   "w": 720,
+   "h": 1008,
+   "src": "players/cards/wang-zican.webp"
+  },
+  "owners": 0
+ },
+ {
+  "id": "x-xie-yongbo",
+  "kind": "player",
+  "name": "谢咏博",
+  "team": "g2-4",
+  "number": 10,
+  "ovr": 91,
+  "rarity": "epic",
+  "art": {
+   "w": 720,
+   "h": 1008,
+   "src": "players/cards/xie-yongbo.webp"
+  },
+  "owners": 0
+ },
+ {
+  "id": "x-liu-shuo",
+  "kind": "player",
+  "name": "刘朔",
+  "team": "g1-10",
+  "number": null,
+  "ovr": 93,
+  "rarity": "epic",
+  "art": {
+   "w": 720,
+   "h": 1008,
+   "src": "players/cards/liu-shuo.webp"
+  },
+  "owners": 0
+ },
+ {
+  "id": "x-wang-fengchi",
+  "kind": "player",
+  "name": "王凤篪",
+  "team": "g2-3",
+  "number": 7,
+  "ovr": 91,
+  "rarity": "epic",
+  "art": {
+   "src": "players/cards/wang-fengchi-calf.webp",
+   "w": 720,
+   "h": 1008
+  },
+  "owners": 0
+ },
+ {
+  "id": "x-wei-fangzhou",
+  "kind": "player",
+  "name": "魏方洲",
+  "team": "g2-12",
+  "number": null,
+  "ovr": 84,
+  "rarity": "rare",
+  "art": {
+   "w": 720,
+   "h": 1008,
+   "src": "players/cards/wei-fangzhou.webp"
+  },
+  "owners": 0
+ },
+ {
+  "id": "x-wang-zihe",
+  "kind": "player",
+  "name": "王子赫",
+  "team": "g2-12",
+  "number": null,
+  "ovr": 83,
+  "rarity": "rare",
+  "art": {
+   "w": 720,
+   "h": 1008,
+   "src": "players/cards/wang-zihe.webp"
+  },
+  "owners": 0
+ },
+ {
+  "id": "x-li-peiliang",
+  "kind": "player",
+  "name": "李沛良",
+  "team": "g2-12",
+  "number": null,
+  "ovr": 88,
+  "rarity": "rare",
+  "art": {
+   "src": "players/cards/li-peiliang-drive-88.webp",
+   "w": 720,
+   "h": 1008
+  },
+  "owners": 0
+ },
+ {
+  "id": "x-zhang-gaorui",
+  "kind": "player",
+  "name": "张高睿",
+  "team": "g2-12",
+  "number": null,
+  "ovr": 85,
+  "rarity": "epic",
+  "art": {
+   "src": "players/cards/zhang-gaorui-hair.webp",
+   "w": 720,
+   "h": 1008
+  },
+  "owners": 0
+ },
+ {
+  "id": "x-tian-haowen",
+  "kind": "player",
+  "name": "田皓文",
+  "team": "g2-8",
+  "number": null,
+  "ovr": 90,
+  "rarity": "epic",
+  "art": {
+   "w": 720,
+   "h": 1008,
+   "src": "players/cards/tian-haowen.webp"
+  },
+  "owners": 0
+ },
+ {
+  "id": "x-sun-zhe",
+  "kind": "player",
+  "name": "孙喆",
+  "team": "g2-8",
+  "number": null,
+  "ovr": 94,
+  "rarity": "legend",
+  "art": {
+   "src": "players/cards/sun-zhe.webp",
+   "w": 720,
+   "h": 926,
+   "plate": [
+    330,
+    822
+   ]
+  },
+  "owners": 0
+ },
+ {
+  "id": "x-li-haiwei",
+  "kind": "player",
+  "name": "李海威",
+  "team": "g2-9",
+  "number": null,
+  "ovr": 94,
+  "rarity": "legend",
+  "art": {
+   "src": "players/cards/li-haiwei.webp",
+   "w": 720,
+   "h": 926,
+   "plate": [
+    360,
+    824,
+    0.9
+   ]
+  },
+  "owners": 0
+ },
+ {
+  "id": "x-pang-shuo",
+  "name": "庞朔",
+  "ovr": 61,
+  "rarity": "common",
+  "kind": "player",
+  "team": "g2-11",
+  "player_id": null,
+  "portrait": null,
+  "art": {
+   "src": "players/cards/pang-shuo-corrected.webp",
+   "w": 720,
+   "h": 1008
+  },
+  "owners": 0
+ },
+ {
+  "id": "x-wei-yanhe",
+  "name": "韦岩赫",
+  "ovr": 83,
+  "rarity": "rare",
+  "kind": "player",
+  "team": "g2-11",
+  "player_id": null,
+  "portrait": null,
+  "art": {
+   "src": "players/cards/wei-yanhe.webp",
+   "w": 720,
+   "h": 1008
+  },
+  "owners": 0
+ },
+ {
+  "kind": "player",
+  "owners": 0,
+  "id": "p-29",
+  "name": "徐朗珺",
+  "team": "g2-3",
+  "number": 0,
+  "ovr": 94,
+  "rarity": "legend",
+  "art": {
+   "src": "players/cards/xu-langjun-heat.webp",
+   "w": 720,
+   "h": 870,
+   "plate": [
+    354,
+    767,
+    0.82
+   ]
+  }
+ },
+ {
+  "kind": "player",
+  "owners": 0,
+  "id": "p-5",
+  "name": "崔立铭",
+  "team": "g2-6",
+  "number": 88,
+  "ovr": 96,
+  "rarity": "legend",
+  "art": {
+   "src": "players/cards/cui-liming-battlegrounds.webp",
+   "w": 720,
+   "h": 960,
+   "plate": [
+    360,
+    808,
+    0.95
+   ]
+  }
+ },
+ {
+  "kind": "player",
+  "owners": 0,
+  "id": "x-liu-peihang",
+  "name": "刘佩杭",
+  "team": "teachers",
+  "number": 7,
+  "ovr": 100,
+  "rarity": "legend",
+  "art": {
+   "src": "players/cards/liu-peihang-goat.webp",
+   "w": 720,
+   "h": 962,
+   "ratingLabel": "GOAT"
+  }
+ },
+ {
+  "id": "p-22",
+  "name": "曹景淅",
+  "kind": "player",
+  "team": "g2-12",
+  "number": null,
+  "ovr": 94,
+  "rarity": "legend",
+  "art": {
+   "src": "players/cards/cao-jingxi-battlegrounds.webp",
+   "w": 720,
+   "h": 931,
+   "plate": [
+    360,
+    811,
+    0.92
+   ]
+  },
+  "owners": 0
+ },
+ {
+  "id": "x-wang-zexuan",
+  "name": "王泽暄",
+  "team": "g2-7",
+  "kind": "player",
+  "number": 23,
+  "ovr": 94,
+  "rarity": "legend",
+  "art": {
+   "src": "players/cards/wang-zexuan-splash.webp",
+   "w": 720,
+   "h": 908,
+   "plate": [
+    359,
+    805,
+    0.86
+   ]
+  },
+  "owners": 0
+ },
+ {
+  "id": "p-15",
+  "kind": "player",
+  "name": "田伟棋",
+  "team": "g2-6",
+  "number": null,
+  "ovr": 98,
+  "rarity": "legend",
+  "owners": 0,
+  "art": {
+   "src": "players/cards/tian-weiqi-flash-solo.webp",
+   "w": 720,
+   "h": 955,
+   "plate": [
+    360,
+    836,
+    0.88
+   ]
+  }
+ },
+ {
+  "id": "x-zhao-shihan",
+  "kind": "player",
+  "name": "赵世涵",
+  "team": "g2-9",
+  "number": 30,
+  "ovr": 97,
+  "rarity": "animated",
+  "owners": 0,
+  "art": {
+   "src": "players/cards/zhao-shihan.webp",
+   "w": 720,
+   "h": 1008
+  }
+ },
+ {
+  "id": "x-xing-yifei-seated",
+  "kind": "player",
+  "name": "邢逸飞",
+  "team": "g2-3",
+  "number": null,
+  "ovr": 83,
+  "rarity": "rare",
+  "owners": 0,
+  "art": {
+   "src": "players/cards/xing-yifei-seated.webp",
+   "w": 720,
+   "h": 1008
+  }
+ },
+ {
+  "id": "p-33",
+  "kind": "player",
+  "name": "蓝泽天",
+  "team": "g2-8",
+  "number": 31,
+  "ovr": 96,
+  "rarity": "legend",
+  "art": {
+   "src": "players/cards/lan-zetian-prime-gold.webp",
+   "w": 720,
+   "h": 960
+  },
+  "owners": 0
+ },
+ {
+  "id": "x-bao-minghao",
+  "kind": "player",
+  "name": "包明昊",
+  "team": "g2-3",
+  "number": 34,
+  "ovr": 84,
+  "rarity": "rare",
+  "art": {
+   "src": "players/cards/bao-minghao.webp",
+   "w": 720,
+   "h": 1008
+  },
+  "owners": 0
+ },
+ {
+  "id": "x-yi-haotong",
+  "kind": "player",
+  "name": "伊浩铜",
+  "team": "g2-6",
+  "number": null,
+  "ovr": 95,
+  "rarity": "legend",
+  "art": {
+   "src": "players/cards/yi-haotong-season3.webp",
+   "w": 720,
+   "h": 947
+  },
+  "owners": 0
+ },
+ {
+  "id": "x-li-wenbo",
+  "kind": "player",
+  "name": "李文博",
+  "team": "g2-3",
+  "number": null,
+  "ovr": 96,
+  "rarity": "legend",
+  "art": {
+   "src": "players/cards/li-wenbo-alumni.webp",
+   "w": 500,
+   "h": 709,
+   "plate": [255, 595, 0.73]
+  },
+  "owners": 0
+ }
+]
